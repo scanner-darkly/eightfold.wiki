@@ -16,7 +16,7 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 - use the knobs to change algorithm parameters to modify the sequence
 - use `MODULATION` outputs to modulate voice parameters (oscillator waveform / filter cutoff / etc)
 
-## KNOB FUNCTIONS
+## KNOB REFERENCE
 
 | Knob | Function |
 | ---: | :------- |       
@@ -35,17 +35,35 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 
 See below for more details on what each function does.
 
+## I'M GETTING NO SOUND!
+
+If you're not getting any notes generated, check the following:
+
+- Double check your connections - you should have at least one voice CV/gate connected to your sound source (typically an oscillator and an envelope).
+
+- Internal clock is disabled if something is plugged into the `Clock` input. If it works after unplugging the external clock, the issue is with the external clock being too slow or not sending triggers.
+
+- Make sure there is at least one note selected in the current scale. No notes are generated if the scale is empty.
+
+- Try increasing `LENGTH` parameter (if it's too short, it's possible there are no gates within that sequence).
+
+- Try reducing `SPACE` parameter.
+
+- Try changing `ALGO X` and `ALGO Y` parameters - in some rare conditions the combination of various algorithm parameters can result in no gates generated.
+
 ## SCALES
+
+<img src="https://github.com/scanner-darkly/eightfold-docs/blob/main/images/scale_section.jpg?raw=true" alt="quick start patch" width="719" height="147" />
 
 The top section with the red inputs / buttons / knobs is the scale section. This is where you select the notes that will be used in a generated sequence.
 There are two scales available, and you can switch between them manually or by sending a trigger to `Toggle Scales A/B` input (next to `A` and `B` labels).
 The manual switch can also select both scales at once, giving you a two octave range (scale B is transposed an octave up in this case).
 
-There are 16 pentatonic scale presets available which can be selected with a knob or a control voltage. The linked button enables or disables presets - make sure
-to disable them to prevent overwriting the notes that are currently selected. The presets cannot be overwritten - if you select a preset and change any notes,
-those changes will not be stored in the preset.
+There are 16 pentatonic scale presets available which can be selected with a knob or a control voltage. The linked button enables or disables presets - once you select a preset, **make sure to turn it off** to prevent overwriting the notes that are currently selected. The presets cannot be overwritten - if you select a preset and change any notes, those changes will not be stored in the preset.
 
 Each scale can be transposed an octave up with a button or a gate sent to the corresponding input.
+
+**Important:** no notes are generated if the current scale(s) doesn't have any notes selected.
 
 ## CLOCKING
 
