@@ -103,3 +103,5 @@ you can use a single cable for all 8 voices by connecting to CV/gate output 1. T
 modulation CV/gate 5-8 with a non polyphonic module, connect output 1 to a [Split](https://library.vcvrack.com/Fundamental/Split) module.
 
 [Lines module](https://github.com/scanner-darkly/eightfold?tab=readme-ov-file#lines) can help with visualizing the polyphonic outputs.   
+
+## TO BE CONTINUED
