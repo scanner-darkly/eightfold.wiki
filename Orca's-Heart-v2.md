@@ -20,18 +20,18 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 
 | Knob | Function |
 | ---: | :------- |       
-|`SPEED`|the internal clock speed (BPM)|
-|`LENGTH`|the length of the sequence (steps)|
+|`SPEED`|internal clock speed (BPM)|
+|`LENGTH`|length of the sequence (steps)|
 |`TRANS`|transposition (1V/Oct)|
 |`GATE L`|voice gate length (sec)|
-|`VOICES`|number of voices|
-|`SPREAD`|spread voices across a step|
+|`VOICES`|voice count|
+|`SPREAD`|delay between voices|
 |`ALGO X`|algorithm X parameter|
 |`ALGO Y`|algorithm Y parameter|
-|`SHIFT`|algorithm shift parameter|
-|`SPACE`|add more "space" to sequence|
-|`ROTATE`|rotate sequences for different voices|
-|`XMOD`|add internal cross modulation|
+|`SHIFT`|scale shift parameter|
+|`SPACE`|silence level|
+|`ROTATE`|sequence shift|
+|`XMOD`|internal cross modulation|
 
 See below for more details on what each function does.
 
