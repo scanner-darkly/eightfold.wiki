@@ -21,7 +21,7 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 | Knob | Function |
 | ---: | :------- |       
 |`SPEED`|internal clock speed (BPM)|
-|`LENGTH`|length of the sequence (steps)|
+|`LENGTH`|sequence length (steps)|
 |`TRANS`|transposition (1V/Oct)|
 |`GATE L`|voice gate length (sec)|
 |`VOICES`|voice count|
