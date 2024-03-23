@@ -51,6 +51,24 @@ If you're not getting any notes generated, check the following:
 
 - Try changing `ALGO X` and `ALGO Y` parameters - in some rare conditions the combination of various algorithm parameters can result in no gates generated.
 
+## V2 VS V1
+
+Here is what's new / different in v2:
+
+- the number of voices and modulation CV/gates increased from 4 to 8
+- polyphonic outputs
+- 16 scale presets
+- both scales can be selected at once, giving a 2 octave range scale
+- interface is easier to read when zoomed out
+- `SPEED` knob has improved response to allow for more precise control in lower range
+- max `LENGTH` increased from 32 to 64 steps
+- `TRANS` range increased to -3..+3 octaves
+- `SPACE` parameter improved and sounds more musical
+- new `VOICE` parameter to control the number of voices
+- new `SPREAD` parameter - delay each voice for a “strum” effect
+- new `ROTATE` parameter - shift voice sequences against each other
+- new `XMOD` parameter - add internal cross modulation
+
 ## SCALES
 
 <img src="https://github.com/scanner-darkly/eightfold-docs/blob/main/images/scale_section.jpg?raw=true" alt="quick start patch" width="719" height="147" />
