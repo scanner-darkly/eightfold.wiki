@@ -4,7 +4,7 @@ An eight-voice algorithmic sequence generator, the new version of [orca's heart]
 This module generates sequences using an algorithm - instead of programming a sequence, you select the scale notes and control the algorithm parameters. You can use
 it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be used to modulate Orca's Heart itself or other modules in your patch.
 
-### quick start
+## QUICK START
 
 <img src="https://github.com/scanner-darkly/eightfold-docs/blob/main/images/easy_start_patch.jpg?raw=true" alt="quick start patch" width="506" height="230" />
 
@@ -15,7 +15,7 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 - use the knobs to change algorithm parameters to modify the sequence
 - use `MODULATION` outputs to modulate voice parameters (oscillator waveform / filter cutoff / etc)
 
-### knob functions
+## KNOB FUNCTIONS
 
 | Knob | Function |
 | ---: | :------- |       
@@ -34,7 +34,7 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 
 See below for more details on what each function does.
 
-### scale section
+## SCALES
 
 The top section with the red inputs / buttons / knobs is the scale section. This is where you select the notes that will be used in a generated sequence.
 There are two scales available, and you can switch between them manually or by sending a trigger to `Toggle Scales A/B` input (next to `A` and `B` labels).
@@ -46,12 +46,12 @@ those changes will not be stored in the preset.
 
 Each scale can be transposed an octave up with a button or a gate sent to the corresponding input.
 
-### clocking
+## CLOCKING
 
 The module has an internal clock which you can control with the `SPEED` knob (the value is BPM). This clock is sent to the `Clock` output. The internal clock is
 disabled if something is connected to the `Clock` input - send a trigger here to sync Orca's Heart to another module.
 
-### outputs
+## OUTPUTS
 
 There are two main groups of outputs (in addition to the `Clock` and `Reset` outputs):
 
