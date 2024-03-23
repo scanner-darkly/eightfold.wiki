@@ -8,8 +8,6 @@ it to sequence up to 8 voices and produce 8 modulation CVs and gates that can be
 
 <img src="https://github.com/scanner-darkly/eightfold-docs/blob/main/images/easy_start_patch.jpg?raw=true" alt="quick start patch" width="506" height="230" />
 
-For the most basic use:
-
 - connect `VOICES` CV outputs to 1V/Oct (pitch) oscillator inputs
 - connect `VOICES` gate outputs to the envelopes that are used to control the VCAs the oscillators are going through
 - select scale notes - the white LED shows the currently selected scale
