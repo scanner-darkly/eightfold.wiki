@@ -8,7 +8,7 @@ The `DOT` mode changes the behaviour so that only the gate for the highest reach
 
 The polyphonic `LEVELS` input can be used to control levels - 8 voltages applied here will be added to the knob values. [Formation module](https://github.com/scanner-darkly/eightfold/wiki/Formation) is great for controlling levels, since you can easily create 8 spread voltages instead of setting individual knobs:
 
-<img src="https://github.com/scanner-darkly/eightfold-docs/blob/main/images/formation_comparator_transgate.jpg?raw=true" alt="formation patched to comparator's levels input" width="210" height="379" />
+<img src="https://github.com/scanner-darkly/eightfold-docs/blob/main/images/formation_lines_comparator.jpg?raw=true" alt="formation patched to comparator's levels input" width="210" height="379" />
 
 You can use [Lines](https://github.com/scanner-darkly/eightfold/wiki/Lines) to easily visualize the levels.
 
